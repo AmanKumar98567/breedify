@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18303655541",
+    "project_id": "breedify-67c44",
+    "storage_bucket": "breedify-67c44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18303655541:android:231affdb68551f3617623c",
+        "android_client_info": {
+          "package_name": "com.example.breedifylearning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkvOZffwnT4_bNj5tgdELyyCWRrt3M9Ks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
